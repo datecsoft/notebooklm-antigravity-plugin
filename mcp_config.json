@@ -1,0 +1,34 @@
+{
+  "mcpServers": {
+    "notebook": {
+      "serverUrl": "https://notebook.googleapis.com/mcp",
+      "headers": {
+        "x-goog-user-project": "${GCP_PROJECT_ID}"
+      },
+      "oauth": {
+        "clientId": "${OAUTH_CLIENT_ID}",
+        "clientSecret": "${OAUTH_CLIENT_SECRET}"
+      },
+      "variables": [
+        {
+          "name": "GCP_PROJECT_ID",
+          "title": "Google Cloud Project ID",
+          "description": "ID del proyecto de Google Cloud donde habilitaste Gemini Notebook API (ej. mi-proyecto-123456).",
+          "link": "https://console.cloud.google.com/apis/library/notebook.googleapis.com"
+        },
+        {
+          "name": "OAUTH_CLIENT_ID",
+          "title": "OAuth 2.0 Client ID",
+          "description": "Client ID (tipo Web application) con el Redirect URI https://antigravity.google/oauth-callback registrado.",
+          "link": "https://console.cloud.google.com/auth/clients"
+        },
+        {
+          "name": "OAUTH_CLIENT_SECRET",
+          "title": "OAuth 2.0 Client Secret",
+          "description": "Client Secret asociado a tu OAuth 2.0 Client ID.",
+          "link": "https://console.cloud.google.com/auth/clients"
+        }
+      ]
+    }
+  }
+}

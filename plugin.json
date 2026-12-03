@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "gemini-notebook",
+  "displayName": "Gemini Notebook (NotebookLM)",
+  "version": "1.0.0",
+  "description": "Conecta Antigravity con el servidor MCP oficial de Google Gemini Notebook (NotebookLM) para crear cuadernos, listar fuentes e ingerir URLs, videos de YouTube y documentos Markdown.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Lista mis cuadernos disponibles en NotebookLM.",
+    "Crea un cuaderno llamado 'Investigación Q1' y agrega estas URLs como fuentes.",
+    "Revisa qué fuentes del cuaderno ya están en estado ACTIVE."
+  ],
+  "homepage": "https://developers.google.com/notebook/docs/mcp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "notebooklm",
+    "gemini-notebook",
+    "google",
+    "research",
+    "mcp"
+  ]
+}
